@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { ArrowDown, ArrowUpRight, Menu, X, MapPin, Phone, Mail, Sparkles, Heart, Eye, Palette, MessageCircle, Instagram, Facebook, Youtube, Video, PenTool, MonitorPlay, ChevronUp } from 'lucide-react';
 import './style.css';
 
-const A='/assets/';
+const A = `${import.meta.env.BASE_URL}assets/`;
 const projects=[
  {img:'project-water.png',title:'Eau Vivifiante',type:'Communication digitale',desc:'Création de contenu publicitaire et valorisation d’une marque d’eau.'},
  {img:'project-podiatry-1.png',title:'Clinique podiatrique',type:'Community management',desc:'Visuel de sensibilisation autour du bien-être et de la santé des pieds.'},
